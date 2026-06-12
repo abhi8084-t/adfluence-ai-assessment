@@ -1,0 +1,50 @@
+[
+  {
+    "id": "CR-01",
+    "name": "Alex Tech",
+    "reach": 150000,
+    "cost": 5000,
+    "topics": ["tech", "python", "coding", "hardware"],
+    "conflict_ids": ["CR-04"]
+  },
+  {
+    "id": "CR-02",
+    "name": "Sarah Beauty",
+    "reach": 220000,
+    "cost": 6500,
+    "topics": ["fashion", "beauty", "makeup", "lifestyle"],
+    "conflict_ids": []
+  },
+  {
+    "id": "CR-03",
+    "name": "Fit Dave",
+    "reach": 180000,
+    "cost": 4500,
+    "topics": ["fitness", "wellness", "running", "nutrition"],
+    "conflict_ids": ["CR-06"]
+  },
+  {
+    "id": "CR-04",
+    "name": "Tech Byte",
+    "reach": 130000,
+    "cost": 4000,
+    "topics": ["tech", "gadgets", "hardware"],
+    "conflict_ids": ["CR-01"]
+  },
+  {
+    "id": "CR-05",
+    "name": "Crypto Investor",
+    "reach": 95000,
+    "cost": 3000,
+    "topics": ["finance", "investing", "crypto"],
+    "conflict_ids": []
+  },
+  {
+    "id": "CR-06",
+    "name": "Healthy Elena",
+    "reach": 160000,
+    "cost": 5500,
+    "topics": ["fitness", "yoga", "wellness", "lifestyle"],
+    "conflict_ids": ["CR-03"]
+  }
+]
